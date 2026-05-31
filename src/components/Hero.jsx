@@ -1,0 +1,31 @@
+import HeroImage from '../assets/images/vanes_hero.png';
+import linkedinIc from '../assets/icons/linkedin-ic.png';
+import emailIc from '../assets/icons/email-ic.png';
+
+function Hero() {
+    return (
+        <div className="relative bg-brand-dark rounded-b-[10%] pt-28 pb-24 min-h-[85vh]">
+            <div className="absolute top-28 bottom-24 left-1/2 -translate-x-1/2 bg-linear-to-b from-[#495A9A] to-brand-dark min-h-full w-11/12 px-8 text-white grid md:grid-cols-2 items-center">
+                <div className="relative flex-col place-content-evenly">
+                    <h3 className="text-brand-secondary text-xl text-brand-accent">Hello! My Name</h3>
+                    <h1 className="text-5xl font-bold my-2 text-brand-blue">Benedictus Julius Vanesa</h1>
+                    <p className="text-2xl">Aspiring Fullstack Web <br/> Developer</p>
+                    <div className="flex w-20 justify-between mt-5">
+                        <a className="bg-white rounded-lg p-2 cursor-pointer" href="https://www.linkedin.com/in/benjuliusv">
+                            <img className='w-5 h-5' src={linkedinIc} alt="" />
+                        </a>
+                        <a className="bg-white rounded-lg p-2 cursor-pointer" href="mailto:vanesbenedictus@gmail.com">
+                            <img className='w-5 h-5' src={emailIc} alt="" />
+                        </a>
+                    </div>
+                </div>
+                <div className="flex justify-center">
+                    <img className="w-full max-w-140" src={HeroImage} alt="" />
+                </div>
+            </div>
+        </div>
+    )
+}
+
+
+export default Hero;

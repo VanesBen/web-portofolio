@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #1E1E1E;
+  --color-brand-blue: #ABDBE6;
+  --color-brand-accent: #72DDC3;
+  --color-brand-blueDark: #7888DE;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
