@@ -6,17 +6,17 @@ import project3Img from "../assets/images/project-3.png";
 const projectList = [
     { 
         id: 1, 
-        title: "Dot Quiz App", 
+        title: "Dibitech", 
         imageUrl: project1Img,
-        description: "A dynamic quiz application that delivers interactive, real-time questions. To move beyond static data, I solve the technical challenge of RESTful API integration from scratch. By navigating the complexities of asynchronous data fetching, I successfully connected the application to a third-party Open API, ensuring seamless and on-the-fly content rendering for users.",
-        link: "https://github.com/VanesBen/dot-quiz-app"
+        description: "A full-stack digital marketplace connecting buyers and sellers of digital goods. To deliver a secure platform, I tackled the technical challenge of bridging React with PHP Laravel and maintaining FE-BE data consistency. By engineering robust RESTful API contracts and implementing user authentication, I ensured seamless state synchronization and safe data exchange.",
+        link: "https://github.com/VanesBen/Assignment_React"
     },
     { 
         id: 2, 
-        title: "New Recruitment App", 
+        title: "Dot Quiz App", 
         imageUrl: project2Img,
-        description: "A recruitment web portal to streamline the onboarding process for new laboratory assistants. Assigned on the frontend side, I overcame the learning curve of Laravel's Blade templating engine. By researching and applying technical documentation, I successfully integrated a responsive UI with server-side rendering, delivering a seamless administrative experience.",
-        link: "https://github.com/VanesBen/ispm_new-recruitment-islab"
+        description: "A dynamic quiz application that delivers interactive, real-time questions. To move beyond static data, I solve the technical challenge of RESTful API integration from scratch. By navigating the complexities of asynchronous data fetching, I successfully connected the application to a third-party Open API, ensuring seamless and on-the-fly content rendering for users.",
+        link: "https://github.com/VanesBen/dot-quiz-app"
     },
     { 
         id: 3, 
