@@ -1,11 +1,11 @@
 import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import AboutMe from './components/AboutMe'
-import Portofolio from './components/Portfolio'
-import Experience from './components/Experience'
-import Certification from './components/Certification'
+import Project from './components/Project'
+import Portofolio from './components/Experience'
 import Footer from './components/Footer'
+import Certicate from './components/Certicate'
+import Experience from './components/Experience'
 
 
 function App() {
@@ -14,10 +14,9 @@ function App() {
     <>
       <Navbar />
       <Hero />
-      <AboutMe />
-      <Portofolio />
-      <Experience />
-      <Certification />
+      <Project />
+      <Experience/>
+      <Certicate/>
       <Footer />
     </>
   )

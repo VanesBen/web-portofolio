@@ -21,7 +21,7 @@ function Navbar () {
     }
 
     return (
-      <nav className="fixed z-10 bg-brand-dark top-0 transform left-1/2 -translate-x-1/2 w-full flex items-center justify-between py-5 px-5 md:pl-52 md:pr-20 rounded-b-lg">
+      <nav className="fixed z-10 border-b-2 border-brand-accent bg-brand-dark top-0 transform left-1/2 -translate-x-1/2 w-full flex items-center justify-between py-5 px-5 md:pl-52 md:pr-20">
         <a className="block text-white font-bold text-xl" href="#hero">
           <h3>
           BENEDICTUS <br/>
@@ -36,13 +36,13 @@ function Navbar () {
             >
             {navLinks.map((link) => (
                 /* Jarak bawah cuma buat mobile, desktop di-reset ke 0 */
-                <li key={link.label} className="mb-10 lg:mb-0">
-                <a 
-                    href={link.href} 
-                    className="text-white text-[20px] font-semibold hover:text-indigo-200 transition-colors"
-                >
-                    {link.label}
-                </a>
+                <li key={link.label} className="mb-10 lg:mb-0 md:border-none border-b border-b-brand-accent pb-3">
+                  <a 
+                      href={link.href} 
+                      className="text-white text-[20px] font-semibold hover:text-brand-blueDark transition-colors"
+                  >
+                      {link.label}
+                  </a>
                 </li>
             ))}
         </ul>
